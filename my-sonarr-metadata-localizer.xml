@@ -18,7 +18,7 @@ Docker image that updates Sonarr-generated NFO files using TMDb localized metada
   <Category>MediaApp:Video</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://iili.io/qKfsxN2.png</Icon>
+  <Icon>https://raw.githubusercontent.com/waazaa-fr/unraid-templates/main/images/my-sonarr-metadata-localizer-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
