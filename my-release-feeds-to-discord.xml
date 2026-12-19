@@ -13,7 +13,7 @@
   <Category>Tools:</Category>
   <WebUI>http://[IP]:[PORT:6543]</WebUI>
   <TemplateURL/>
-  <Icon>https://codeberg.org/waazaa/release-feeds-to-discord/raw/branch/main/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/waazaa-fr/unraid-templates/main/images/my-release-feeds-to-discord-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

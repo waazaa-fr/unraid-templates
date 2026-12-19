@@ -30,7 +30,7 @@ If you map a folder to /var/www from your UnRAID (which is the default), inside 
   <Category>Tools:</Category>
   <WebUI>http://[IP]:[PORT:80]</WebUI>
   <TemplateURL/>
-  <Icon>https://png.pngtree.com/png-vector/20221029/ourmid/pngtree-web-hosting-server-icon-png-image_6400702.png</Icon>
+  <Icon>https://raw.githubusercontent.com/waazaa-fr/unraid-templates/main/images/shared-pngtree-web-hosting-server-icon-png-image_6400702-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
